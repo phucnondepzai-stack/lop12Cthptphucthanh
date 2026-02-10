@@ -1,0 +1,1219 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>12C - Vibes Only 🏫✨</title>
+    <style>
+        /* GENZ RESET */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --neon-pink: #ff00ff;
+            --neon-blue: #00ffff;
+            --neon-green: #00ff88;
+            --neon-yellow: #ffff00;
+            --vibe-purple: #c8a2ff;
+            --vibe-blue: #a2d2ff;
+            --vibe-pink: #ffafcc;
+            --vibe-green: #bde0fe;
+            --dark-bg: #0a0a0f;
+            --glass-bg: rgba(255, 255, 255, 0.05);
+        }
+
+        body {
+            background: var(--dark-bg);
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            color: white;
+            min-height: 100vh;
+            background-image: 
+                radial-gradient(circle at 20% 80%, rgba(255, 0, 255, 0.15) 0%, transparent 40%),
+                radial-gradient(circle at 80% 20%, rgba(0, 255, 255, 0.15) 0%, transparent 40%);
+        }
+
+        /* GLITCH EFFECT - Cực Vibe */
+        .glitch-title {
+            position: relative;
+            animation: glitch 5s infinite;
+        }
+
+        @keyframes glitch {
+            0%, 92%, 96%, 100% { transform: translate(0); }
+            93% { transform: translate(-2px, 2px); }
+            94% { transform: translate(2px, -1px); }
+            95% { transform: translate(-1px, 1px); }
+        }
+
+        /* HEADER - TikTok Vibes */
+        header {
+            background: linear-gradient(45deg, 
+                rgba(255, 0, 255, 0.3), 
+                rgba(0, 255, 255, 0.3));
+            padding: 25px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            border-bottom: 3px solid var(--neon-pink);
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::before {
+            content: "✨🏫📚🎯🌟🎮🦄🍄🎀🧠💻🎨⚡";
+            position: absolute;
+            font-size: 30px;
+            opacity: 0.2;
+            animation: emojiFlow 20s linear infinite;
+        }
+
+        @keyframes emojiFlow {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100%); }
+        }
+
+        h1 {
+            font-size: 3em;
+            background: linear-gradient(45deg, 
+                var(--neon-pink), 
+                var(--neon-blue), 
+                var(--neon-green));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 0 30px rgba(255, 255, 255, 0.3);
+            margin-bottom: 10px;
+            font-weight: 900;
+        }
+
+        .vibe-subtitle {
+            font-size: 1.3em;
+            color: var(--vibe-pink);
+            font-style: italic;
+        }
+
+        /* NAVIGATION - Discord Vibes */
+        .vibe-nav {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(15px);
+            border-radius: 50px;
+            margin: 20px auto 30px;
+            max-width: 900px;
+            flex-wrap: wrap;
+            border: 2px solid var(--neon-blue);
+            box-shadow: 0 0 25px rgba(0, 255, 255, 0.2);
+        }
+
+        .vibe-btn {
+            padding: 12px 25px;
+            background: linear-gradient(45deg, var(--vibe-purple), var(--vibe-blue));
+            border: none;
+            border-radius: 25px;
+            color: black;
+            font-weight: bold;
+            font-size: 1.1em;
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .vibe-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+            transition: 0.5s;
+        }
+
+        .vibe-btn:hover::before {
+            left: 100%;
+        }
+
+        .vibe-btn:hover {
+            transform: translateY(-5px) scale(1.08);
+            box-shadow: 0 10px 30px var(--neon-pink);
+        }
+
+        .vibe-btn.active {
+            background: linear-gradient(45deg, var(--neon-pink), var(--neon-blue));
+            color: white;
+            box-shadow: 0 0 20px var(--neon-pink);
+        }
+
+        /* MAIN CONTAINER - Instagram Aesthetic */
+        .main-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* PAGES */
+        .vibe-page {
+            display: none;
+            animation: slideUp 0.5s ease;
+        }
+
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .vibe-page.active {
+            display: block;
+        }
+
+        /* HOME PAGE */
+        .home-content {
+            padding: 30px;
+        }
+
+        .teacher-vibes {
+            background: linear-gradient(135deg, 
+                rgba(200, 162, 255, 0.2), 
+                rgba(162, 210, 255, 0.2));
+            padding: 40px;
+            border-radius: 25px;
+            margin-bottom: 40px;
+            border: 3px dashed var(--neon-pink);
+            position: relative;
+            backdrop-filter: blur(5px);
+        }
+
+        .teacher-vibes::after {
+            content: "💖 QUEEN VIBES 💖";
+            position: absolute;
+            bottom: -15px;
+            right: 30px;
+            background: var(--neon-pink);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            font-weight: bold;
+        }
+
+        .teacher-name {
+            font-size: 2.5em;
+            color: var(--neon-yellow);
+            margin-bottom: 15px;
+            text-shadow: 0 0 20px rgba(255, 255, 0, 0.3);
+        }
+
+        .group-selector {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 50px;
+        }
+
+        .group-vibe-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.4s;
+            border: 2px solid transparent;
+            backdrop-filter: blur(10px);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .group-vibe-card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 20px 40px rgba(0, 255, 255, 0.3);
+        }
+
+        .group-vibe-card:nth-child(1) { border-color: var(--neon-blue); }
+        .group-vibe-card:nth-child(2) { border-color: var(--neon-green); }
+        .group-vibe-card:nth-child(3) { border-color: var(--neon-yellow); }
+        .group-vibe-card:nth-child(4) { border-color: var(--neon-pink); }
+
+        .group-number {
+            font-size: 3em;
+            font-weight: 900;
+            background: linear-gradient(45deg, var(--neon-pink), var(--neon-blue));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+        }
+
+        .member-count {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 8px 20px;
+            border-radius: 20px;
+            display: inline-block;
+            margin: 15px 0;
+            color: var(--neon-green);
+            font-weight: bold;
+        }
+
+        /* GROUP PAGES */
+        .group-header {
+            text-align: center;
+            padding: 40px;
+            border-radius: 25px;
+            margin-bottom: 40px;
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(135deg, 
+                rgba(0, 212, 255, 0.2), 
+                rgba(255, 0, 255, 0.2));
+            backdrop-filter: blur(10px);
+        }
+
+        .group-header h1 {
+            font-size: 2.8em;
+            margin-bottom: 15px;
+        }
+
+        .back-vibe-btn {
+            padding: 12px 30px;
+            background: linear-gradient(45deg, var(--neon-pink), var(--neon-blue));
+            border: none;
+            border-radius: 25px;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            margin-bottom: 30px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.3s;
+        }
+
+        .back-vibe-btn:hover {
+            transform: translateX(-10px);
+            box-shadow: 0 10px 30px var(--neon-pink);
+        }
+
+        /* MEMBERS GRID - BeReal Vibes */
+        .members-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .member-vibe-card {
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 20px;
+            padding: 25px;
+            transition: all 0.3s;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(5px);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .member-vibe-card:hover {
+            transform: scale(1.05);
+            border-color: var(--neon-pink);
+            box-shadow: 0 15px 35px rgba(255, 0, 255, 0.3);
+        }
+
+        .member-content {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+        }
+
+        .member-pic {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid;
+            background: linear-gradient(45deg, var(--neon-pink), var(--neon-blue));
+            padding: 3px;
+            flex-shrink: 0;
+        }
+
+        .member-info {
+            flex: 1;
+        }
+
+        .member-name {
+            font-size: 1.4em;
+            font-weight: bold;
+            color: white;
+            margin-bottom: 5px;
+        }
+
+        .member-role {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.15);
+            padding: 6px 15px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            margin-bottom: 15px;
+            color: var(--neon-yellow);
+        }
+
+        .member-bio {
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.6;
+            font-size: 0.95em;
+        }
+
+        /* FOOTER - Twitter Vibes */
+        footer {
+            text-align: center;
+            padding: 40px;
+            margin-top: 60px;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 25px 25px 0 0;
+            border-top: 2px solid var(--neon-yellow);
+        }
+
+        .class-vibe {
+            font-size: 1.4em;
+            color: var(--vibe-pink);
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        .hashtags {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .hashtag {
+            background: linear-gradient(45deg, var(--neon-pink), var(--neon-blue));
+            color: black;
+            padding: 8px 20px;
+            border-radius: 25px;
+            font-weight: bold;
+        }
+
+        /* CUSTOM CURSOR */
+        .vibe-cursor {
+            width: 20px;
+            height: 20px;
+            background: var(--neon-pink);
+            border-radius: 50%;
+            position: fixed;
+            pointer-events: none;
+            z-index: 9999;
+            mix-blend-mode: difference;
+            transition: transform 0.1s;
+        }
+
+        /* SCROLLBAR */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(45deg, var(--neon-pink), var(--neon-blue));
+            border-radius: 10px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .vibe-nav {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .vibe-btn {
+                width: 90%;
+            }
+            
+            .members-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+            
+            .member-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .member-pic {
+                margin: 0 auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="vibe-cursor"></div>
+
+    <!-- Header -->
+    <header onclick="showPage('home')" class="glitch-title">
+        <h1>12C VIBES 🏫✨</h1>
+        <div class="vibe-subtitle">no cap • slay • main character energy 💅</div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="vibe-nav">
+        <button class="vibe-btn active" onclick="showPage('home')">🏠 HOME</button>
+        <button class="vibe-btn" onclick="showPage('group1')">📚 TỔ 1 (12)</button>
+        <button class="vibe-btn" onclick="showPage('group2')">🎨 TỔ 2 (10)</button>
+        <button class="vibe-btn" onclick="showPage('group3')">💻 TỔ 3 (12)</button>
+        <button class="vibe-btn" onclick="showPage('group4')">🌟 TỔ 4 (11)</button>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="main-container">
+        
+        <!-- =================== HOME PAGE =================== -->
+        <section id="home" class="vibe-page active">
+            <div class="home-content">
+                <div class="teacher-vibes">
+                    <div class="teacher-name">👑 CÔ NGUYỄN THỊ HOÀI</div>
+                    <p style="font-size: 1.2em; line-height: 1.8;">
+                        Queen of 12C 👑 | Mom vibes 💖 | Always slaying 💅<br>
+                        Người dẫn dắt chúng tôi với tất cả tình yêu thương và sự tận tâm. 
+                        Một cô giáo, một người bạn, một người mẹ thứ hai tuyệt vời!
+                    </p>
+                </div>
+
+                <h2 style="text-align: center; color: var(--neon-blue); font-size: 2.5em; margin: 40px 0;">
+                    🎵 OUR VIBE SQUADS 🎵
+                </h2>
+
+                <div class="group-selector">
+                    <!-- Tổ 1 -->
+                    <div class="group-vibe-card" onclick="showPage('group1')">
+                        <div class="group-number">01</div>
+                        <h3 style="color: var(--neon-blue); font-size: 1.8em;">📚 TỔ CÁN BỘ</h3>
+                        <div class="member-count">12 MEMBERS</div>
+                        <p style="color: rgba(255, 255, 255, 0.8); margin: 15px 0;">
+                            Brainiacs • Studygram • Future leaders
+                        </p>
+                        <div style="font-size: 2em;">🧠📖✨</div>
+                    </div>
+
+                    <!-- Tổ 2 -->
+                    <div class="group-vibe-card" onclick="showPage('group2')">
+                        <div class="group-number">02</div>
+                        <h3 style="color: var(--neon-green); font-size: 1.8em;">🎨 TỔ HỖN ĐỘN</h3>
+                        <div class="member-count">10 MEMBERS</div>
+                        <p style="color: rgba(255, 255, 255, 0.8); margin: 15px 0;">
+                            Artists • Designers • Creative minds
+                        </p>
+                        <div style="font-size: 2em;">🖌️🎭✨</div>
+                    </div>
+
+                    <!-- Tổ 3 -->
+                    <div class="group-vibe-card" onclick="showPage('group3')">
+                        <div class="group-number">03</div>
+                        <h3 style="color: var(--neon-yellow); font-size: 1.8em;">💻 TỔ CHẤM NET</h3>
+                        <div class="member-count">12 MEMBERS</div>
+                        <p style="color: rgba(255, 255, 255, 0.8); margin: 15px 0;">
+                            Tech bros • Coders • Digital creators
+                        </p>
+                        <div style="font-size: 2em;">👨‍💻⚡✨</div>
+                    </div>
+
+                    <!-- Tổ 4 -->
+                    <div class="group-vibe-card" onclick="showPage('group4')">
+                        <div class="group-number">04</div>
+                        <h3 style="color: var(--neon-pink); font-size: 1.8em;">🌟 TỔ GIANG NAM</h3>
+                        <div class="member-count">11 MEMBERS</div>
+                        <p style="color: rgba(255, 255, 255, 0.8); margin: 15px 0;">
+                            Performers • Musicians • Entertainers
+                        </p>
+                        <div style="font-size: 2em;">🎵🕺✨</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================== TỔ 1 - 12 THÀNH VIÊN =================== -->
+        <section id="group1" class="vibe-page">
+            <button class="back-vibe-btn" onclick="showPage('home')">⬅️ BACK TO VIBES</button>
+            
+            <div class="group-header">
+                <h1>📚 TỔ 1 - Nơi tụ họp cán bộ 🧠</h1>
+                <p style="font-size: 1.3em; color: var(--vibe-blue);">
+                    12 thành viên • Studygram kings & queens • Future leaders
+                </p>
+            </div>
+
+            <div class="members-grid">
+                <!-- 12 thành viên Tổ 1 -->
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="dungle.jpg" class="member-pic" alt="Hoàng Lê Anh Dũng">
+                        <div class="member-info">
+                            <div class="member-name">HOÀNG LÊ ANH DŨNG</div>
+                            <div class="member-role">Lớp trưởng • Toán học</div>
+                            <p class="member-bio">Người nhiều tiền nhất lớp </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="vietanh.jpg" class="member-pic" alt="Vũ Việt Anh">
+                        <div class="member-info">
+                            <div class="member-name">VŨ VIỆT ANH</div>
+                            <div class="member-role">Thủ khoa • Hóa học</div>
+                            <p class="member-bio">9,75 hoá </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="lanchi.jpg" class="member-pic" alt="Vũ Lan Chi">
+                        <div class="member-info">
+                            <div class="member-name">VŨ LAN CHI</div>
+                            <div class="member-role">Khắc tinh hiếu béo </div>
+                            <p class="member-bio">Chuyên trị hiếu béo </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="hieubeo.jpg" class="member-pic" alt="Nguyễn Trung Hiếu">
+                        <div class="member-info">
+                            <div class="member-name">NGUYỄN TRUNG HIẾU</div>
+                            <div class="member-role">Vua chốt số bá hiếu </div>
+                            <p class="member-bio">Hiếu Lasvegat </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="haimo.jpg" class="member-pic" alt="Nguyễn Hoàng Hải">
+                        <div class="member-info">
+                            <div class="member-name">NGUYỄN HOÀNG HẢI</div>
+                            <div class="member-role">Thể dục • Tin học</div>
+                            <p class="member-bio">Đam mê bóng đá </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="vutung.jpg" class="member-pic" alt="Vũ Văn Tùng">
+                        <div class="member-info">
+                            <div class="member-name">VŨ VĂN TÙNG</div>
+                            <div class="member-role">Sinh học • Y tế</div>
+                            <p class="member-bio">Máy chém tổ 1 </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="truongchinh.jpg" class="member-pic" alt="Bùi Đức Trường">
+                        <div class="member-info">
+                            <div class="member-name">BÙI ĐỨC TRƯỜNG</div>
+                            <div class="member-role">Toán • Logic</div>
+                            <p class="member-bio">Đọc cầu như sgk đặt tay nào ăn tay đấy </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="halinh.jpg" class="member-pic" alt="Quách Thị Hà Linh">
+                        <div class="member-info">
+                            <div class="member-name">QUÁCH THỊ HÀ LINH</div>
+                            <div class="member-role">Ngoại ngữ • Văn hóa</div>
+                            <p class="member-bio">Em không biết miêu tả bạn </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="phuclong.jpg" class="member-pic" alt="Nguyễn Phúc Long">
+                        <div class="member-info">
+                            <div class="member-name">NGUYỄN PHÚC LONG</div>
+                            <div class="member-role">Kinh tế • Toán ứng dụng</div>
+                            <p class="member-bio">Hợp đồng dài hạn</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="kimchi.jpg" class="member-pic" alt="Nguyễn Thị Kim Chi">
+                        <div class="member-info">
+                            <div class="member-name">NGUYỄN THỊ KIM CHI</div>
+                            <div class="member-role">Địa lý • Môi trường</div>
+                            <p class="member-bio">Như bạn Hà Linh em không biết miêu tả gì</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="phucnon.jpg" class="member-pic" alt="Hoàng Minh Phúc">
+                        <div class="member-info">
+                            <div class="member-name">HOÀNG MINH PHÚC</div>
+                            <div class="member-role">Triết học • Toán</div>
+                            <p class="member-bio">Có vay có trả chưa biết bịp bợm là gì</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="quangminh.jpg" class="member-pic" alt="Bùi Quang Minh">
+                        <div class="member-info">
+                            <div class="member-name">BÙI QUANG MINH</div>
+                            <div class="member-role">Nghiên cứu • Viết lách</div>
+                            <p class="member-bio">Vua đi muộn</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================== TỔ 2 - 10 THÀNH VIÊN =================== -->
+        <section id="group2" class="vibe-page">
+            <button class="back-vibe-btn" onclick="showPage('home')">⬅️ BACK TO VIBES</button>
+            
+            <div class="group-header">
+                <h1>🎨 TỔ 2 - TỔ HỖN ĐỘN 🖌️</h1>
+                <p style="font-size: 1.3em; color: var(--vibe-pink);">
+                    10 thành viên • Artists • Designers • Visionaries
+                </p>
+            </div>
+
+            <div class="members-grid">
+                <!-- 10 thành viên Tổ 2 -->
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="doan.jpg" class="member-pic" alt="Nguyễn Công Đoàn">
+                        <div class="member-info">
+                            <div class="member-name">NGUYỄN CÔNG ĐOÀN</div>
+                            <div class="member-role">Dân đen • Họa sĩ</div>
+                            <p class="member-bio">Vua tán gái</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="duc.jpg" class="member-pic" alt="Nguyễn Văn Đức">
+                        <div class="member-info">
+                            <div class="member-name">NGUYỄN VĂN ĐỨC</div>
+                            <div class="member-role">Đánh đoàn là giỏi</div>
+                            <p class="member-bio">Not thing</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="quangtruong.jpg" class="member-pic" alt="Nguyễn Quang Trường">
+                        <div class="member-info">
+                            <div class="member-name">NGUYỄN QUANG TRƯỜNG</div>
+                            <div class="member-role">Kiến trúc sư tương lai</div>
+                            <p class="member-bio">Not thing</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="phuong.jpg" class="member-pic" alt="Phạm Thị Lan Phương">
+                        <div class="member-info">
+                            <div class="member-name">PHẠM THỊ LAN PHƯƠNG</div>
+                            <div class="member-role">Đeo khẩu trang nhiều hơn nghe giảng</div>
+                            <p class="member-bio">Không biết khó thở là gì</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="duythang.jpg" class="member-pic" alt="Trần Duy Thăng">
+                        <div class="member-info">
+                            <div class="member-name">TRẦN DUY THĂNG</div>
+                            <div class="member-role">Vua Bịp</div>
+                            <p class="member-bio">Bịp bạn là giỏi chả được việc gì</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="sam.jpg" class="member-pic" alt="Nguyễn Thành Sâm">
+                        <div class="member-info">
+                            <div class="member-name">NGUYỄN THÀNH SÂM</div>
+                            <div class="member-role">Thủ công mỹ nghệ</div>
+                            <p class="member-bio">Biệt danh sâm m..</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="thanhnhan.jpg" class="member-pic" alt="Nguyễn Thị Thanh Nhàn">
+                        <div class="member-info">
+                            <div class="member-name">NGUYỄN THỊ THANH NHÀN</div>
+                            <div class="member-role">Animator</div>
+                            <p class="member-bio">Not Thing</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="daomai.jpg" class="member-pic" alt="Đào Thanh Mai">
+                        <div class="member-info">
+                            <div class="member-name">ĐÀO THANH MAI</div>
+                            <div class="member-role">Tổ trưởng</div>
+                            <p class="member-bio">Gu đoàn</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="huudai.jpg" class="member-pic" alt="Nguyễn Hữu Đại">
+                        <div class="member-info">
+                            <div class="member-name">NGUYỄN HỮU ĐẠI</div>
+                            <div class="member-role">Cơ thủ</div>
+                            <p class="member-bio">Đại sếu vua vỡ mâm</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="dungluong.jpg" class="member-pic" alt="Lương Tiến Dũng">
+                        <div class="member-info">
+                            <div class="member-name">LƯƠNG TIẾN DŨNG</div>
+                            <div class="member-role">Ceramic artist</div>
+                            <p class="member-bio">Ca sĩiiiii</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================== TỔ 3 - 12 THÀNH VIÊN =================== -->
+        <section id="group3" class="vibe-page">
+            <button class="back-vibe-btn" onclick="showPage('home')">⬅️ BACK TO VIBES</button>
+            
+            <div class="group-header">
+                <h1>💻 TỔ 3 - TỔ CHẤM NET ⚡</h1>
+                <p style="font-size: 1.3em; color: var(--vibe-green);">
+                    12 thành viên • Coders • Gamers • Tech enthusiasts
+                </p>
+            </div>
+
+            <div class="members-grid">
+                <!-- 12 thành viên Tổ 3 -->
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="hue.jpg" class="member-pic" alt="Nguyễn Thị Kim Huệ">
+                        <div class="member-info">
+                            <div class="member-name">NGUYỄN THỊ KIM HUỆ</div>
+                            <div class="member-role"> • Fullstack Dev</div>
+                            <p class="member-bio">Trầm tính</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="anhthe.jpg" class="member-pic" alt="Nguyễn Anh Thế">
+                        <div class="member-info">
+                            <div class="member-name">NGUYỄN ANH THẾ</div>
+                            <div class="member-role">Trùm chợ bóp</div>
+                            <p class="member-bio">Nắm quyền chợ bóp</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="minhhieu.jpg" class="member-pic" alt="Trần Minh Hiếu">
+                        <div class="member-info">
+                            <div class="member-name">TRẦN MINH HIẾU</div>
+                            <div class="member-role">Ồn ào nhất lớp</div>
+                            <p class="member-bio">Nói nhiều nhất lớp</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="quoc.jpg" class="member-pic" alt="Nguyễn Quốc Anh">
+                        <div class="member-info">
+                            <div class="member-name">NGUYỄN QUỐC ANH</div>
+                            <div class="member-role">Hoạ sĩ của 12C</div>
+                            <p class="member-bio">Người vẽ ra background kỷ yếu</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="caolinh.jpg" class="member-pic" alt="Cao Thị Ngọc Linh">
+                        <div class="member-info">
+                            <div class="member-name">CAO THỊ NGỌC LINH</div>
+                            <div class="member-role">Cờ lờ</div>
+                            <p class="member-bio">Linh Tây</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="sinhdai.jpg" class="member-pic" alt="Nguyễn Sinh Đại">
+                        <div class="member-info">
+                            <div class="member-name">NGUYỄN SINH ĐẠI</div>
+                            <div class="member-role">Đẹp zai nhất tổ 3</div>
+                            <p class="member-bio">Anh tóc xoăn</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="ngocanh.jpg" class="member-pic" alt="Vũ Thị Ngọc Anh">
+                        <div class="member-info">
+                            <div class="member-name">VŨ THỊ NGỌC ANH</div>
+                            <div class="member-role">Tổ trưởng</div>
+                            <p class="member-bio">Tổ trưởng tổ 3</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="cuong.jpg" class="member-pic" alt="Hoàng Mạnh Cường">
+                        <div class="member-info">
+                            <div class="member-name">HOÀNG MẠNH CƯỜNG</div>
+                            <div class="member-role">Máy edit</div>
+                            <p class="member-bio">Edit video giỏi</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="khanhlinh.jpg" class="member-pic" alt="Vũ Khánh Linh">
+                        <div class="member-info">
+                            <div class="member-name">VŨ KHÁNH LINH</div>
+                            <div class="member-role">Bí Thư lớp 12C</div>
+                            <p class="member-bio">Bí thư của lớp</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="an.jpg" class="member-pic" alt="Lê Thành An">
+                        <div class="member-info">
+                            <div class="member-name">LÊ THÀNH AN</div>
+                            <div class="member-role">Đối của việt anh</div>
+                            <p class="member-bio">Học bá à</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="thuy.jpg" class="member-pic" alt="Nguyễn Thị Thuý">
+                        <div class="member-info">
+                            <div class="member-name">NGUYỄN THỊ THUÝ</div>
+                            <div class="member-role">Tính nóng như kem</div>
+                            <p class="member-bio">Nóng tính</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="hungtoan.jpg" class="member-pic" alt="Nguyễn Văn Hưng">
+                        <div class="member-info">
+                            <div class="member-name">NGUYỄN VĂN HƯNG</div>
+                            <div class="member-role">Cầu lông</div>
+                            <p class="member-bio">Và cầu lông</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================== TỔ 4 - 11 THÀNH VIÊN =================== -->
+        <section id="group4" class="vibe-page">
+            <button class="back-vibe-btn" onclick="showPage('home')">⬅️ BACK TO VIBES</button>
+            
+            <div class="group-header">
+                <h1>🌟 TỔ 4 - GIANG NAM CAI QUẢN 🎭</h1>
+                <p style="font-size: 1.3em; color: var(--vibe-purple);">
+                    11 thành viên • Musicians • Dancers • Entertainers
+                </p>
+            </div>
+
+            <div class="members-grid">
+                <!-- 11 thành viên Tổ 4 -->
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="thanhlong.jpg" class="member-pic" alt="Nguyễn Thành Long">
+                        <div class="member-info">
+                            <div class="member-name">NGUYỄN THÀNH LONG</div>
+                            <div class="member-role">Tổ trưởng • Singer</div>
+                            <p class="member-bio">Tổ trưởng đẹp zai</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="maitrang.jpg" class="member-pic" alt="Nguyễn Thị Mai Trang">
+                        <div class="member-info">
+                            <div class="member-name">NGUYỄN THỊ MAI TRANG</div>
+                            <div class="member-role">Dancer • Choreographer</div>
+                            <p class="member-bio">Hee em không biết ghi gì</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="thanh.jpg" class="member-pic" alt="Phạm Đức Thành">
+                        <div class="member-info">
+                            <div class="member-name">PHẠM ĐỨC THÀNH</div>
+                            <div class="member-role">Lớp phó học tập</div>
+                            <p class="member-bio">Ngang học bá an thịnh</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="cong.jpg" class="member-pic" alt="Ngô Minh Công">
+                        <div class="member-info">
+                            <div class="member-name">NGÔ MINH CÔNG</div>
+                            <div class="member-role">Pianist • Composer</div>
+                            <p class="member-bio">Not thing</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="daohieu.jpg" class="member-pic" alt="Đào Văn Hiếu">
+                        <div class="member-info">
+                            <div class="member-name">ĐÀO VĂN HIẾU</div>
+                            <div class="member-role">Gian xảo</div>
+                            <p class="member-bio">Lừa người rất giỏi</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="ngocmai.jpg" class="member-pic" alt="Nguyễn Ngọc Mai">
+                        <div class="member-info">
+                            <div class="member-name">NGUYỄN NGỌC MAI</div>
+                            <div class="member-role">Dân đen</div>
+                            <p class="member-bio">Dân thường không có chức vụ gì ngoài chị lớn</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="nam.jpg" class="member-pic" alt="Ninh Giang Nam">
+                        <div class="member-info">
+                            <div class="member-name">NINH GIANG NAM</div>
+                            <div class="member-role">Lớp phó lao động</div>
+                            <p class="member-bio">Đứng đầu chuỗi thức ăn anh em nguyên tố</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="huy.jpg" class="member-pic" alt="Trịnh Thế Huy">
+                        <div class="member-info">
+                            <div class="member-name">TRỊNH THẾ HUY</div>
+                            <div class="member-role">Bí ẩn</div>
+                            <p class="member-bio">Ít khi bỏ khẩu trang</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="ninh.jpg" class="member-pic" alt="Nguyễn Hải Ninh">
+                        <div class="member-info">
+                            <div class="member-name">NGUYỄN HẢI NINH</div>
+                            <div class="member-role">Cây hài tổ 4</div>
+                            <p class="member-bio">Em giang nam</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="member-vibe-card">
+                    <div class="member-content">
+                        <img src="https://i.pravatar.cc/150?img=44"  class="member-pic" alt="Thành viên bí ẩn">
+                        <div class="member-info">
+                            <div class="member-name">THÀNH VIÊN BÍ ẨN</div>
+                            <div class="member-role">Magician • Performer</div>
+                            <p class="member-bio">Bí ẩn</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="class-vibe">12C - WHERE VIBES NEVER DIE ✨</div>
+        <div class="hashtags">
+            <span class="hashtag">#12CVibes</span>
+            <span class="hashtag">#SlayAllDay</span>
+            <span class="hashtag">#NoCap</span>
+            <span class="hashtag">#MainCharacter</span>
+        </div>
+        <p style="margin-top: 20px; opacity: 0.7;">
+            🏫 Niên khóa 2023-2024 • Made with 💖 by 12C
+        </p>
+    </footer>
+
+    <script>
+        // Navigation function
+        function showPage(pageId) {
+            // Hide all pages
+            document.querySelectorAll('.vibe-page').forEach(page => {
+                page.classList.remove('active');
+            });
+            
+            // Remove active from all buttons
+            document.querySelectorAll('.vibe-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            
+            // Show selected page
+            document.getElementById(pageId).classList.add('active');
+            
+            // Add active to clicked button
+            const buttons = document.querySelectorAll('.vibe-btn');
+            buttons.forEach(btn => {
+                if (btn.textContent.includes(pageId.replace('group', 'TỔ '))) {
+                    btn.classList.add('active');
+                }
+            });
+            
+            // Add active to home button if on home page
+            if (pageId === 'home') {
+                document.querySelector('.vibe-btn[onclick="showPage(\'home\')"]').classList.add('active');
+            }
+            
+            // Smooth scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Custom cursor
+        const cursor = document.querySelector('.vibe-cursor');
+        document.addEventListener('mousemove', (e) => {
+            cursor.style.left = e.clientX + 'px';
+            cursor.style.top = e.clientY + 'px';
+        });
+
+        // Add hover effects to cursor
+        document.querySelectorAll('.vibe-btn, .member-vibe-card, .group-vibe-card').forEach(el => {
+            el.addEventListener('mouseenter', () => {
+                cursor.style.transform = 'scale(2)';
+                cursor.style.background = getRandomColor();
+            });
+            
+            el.addEventListener('mouseleave', () => {
+                cursor.style.transform = 'scale(1)';
+                cursor.style.background = 'var(--neon-pink)';
+            });
+        });
+
+        // Random color generator
+        function getRandomColor() {
+            const colors = ['#ff00ff', '#00ffff', '#00ff88', '#ffff00', '#c8a2ff', '#ffafcc'];
+            return colors[Math.floor(Math.random() * colors.length)];
+        }
+
+        // Emoji rain effect
+        function createEmojiRain() {
+            const emojis = ['✨', '💖', '🌟', '🎮', '🦄', '🍄', '🎀', '🧠', '💻', '🎨'];
+            for (let i = 0; i < 8; i++) {
+                const emoji = document.createElement('div');
+                emoji.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+                emoji.style.position = 'fixed';
+                emoji.style.fontSize = '25px';
+                emoji.style.left = Math.random() * 100 + 'vw';
+                emoji.style.top = '-50px';
+                emoji.style.zIndex = '9998';
+                emoji.style.pointerEvents = 'none';
+                emoji.style.animation = `emojiRain ${Math.random() * 2 + 1}s linear`;
+                document.body.appendChild(emoji);
+                
+                setTimeout(() => emoji.remove(), 2000);
+            }
+        }
+
+        // Add keyframes for emoji rain
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes emojiRain {
+                0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+                100% { transform: translateY(100vh) rotate(360deg); opacity: 0; }
+            }
+        `;
+        document.head.appendChild(style);
+
+        // Random emoji rain every 8 seconds
+        setInterval(() => {
+            if (Math.random() > 0.5) {
+                createEmojiRain();
+            }
+        }, 8000);
+
+        // Glitch effect on page switch
+        document.querySelectorAll('.vibe-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelector('header').classList.add('glitch-title');
+                setTimeout(() => {
+                    document.querySelector('header').classList.remove('glitch-title');
+                }, 1000);
+            });
+        });
+
+        // Image error handling
+        document.querySelectorAll('.member-pic').forEach(img => {
+            img.onerror = function() {
+                const gender = Math.random() > 0.5 ? 'men' : 'women';
+                const num = Math.floor(Math.random() * 70) + 1;
+                this.src = `https://randomuser.me/api/portraits/${gender}/${num}.jpg`;
+            };
+        });
+    </script>
+</body>
+</html>
